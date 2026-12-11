@@ -5,7 +5,6 @@ __pycache__/
 .venv/
 venv/
 env/
-.g_env/
 
 # Test and coverage output
 .pytest_cache/
@@ -24,3 +23,6 @@ thetas.json
 .vscode/
 .idea/
 .DS_Store
+
+# Plotting and visualization files
+*.png
