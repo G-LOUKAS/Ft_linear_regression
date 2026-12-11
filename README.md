@@ -27,18 +27,15 @@ src/ft_linear_regression/
 ├── model.py       # estimate_price, compute_cost, gradient_descent
 ├── data.py        # load_data, normalize, denormalize
 └── storage.py     # save_thetas, load_thetas
-
 train.py           # command-line training entry point
 predict.py         # command-line prediction entry point
-tests/             # model and data tests
-data/data.csv      # training data
+data/		       # training data
+├── data.csv
+└── dataperfect.csv
 bonus/             # optional, independent extensions
 ├── plot.py        # data and regression line plot
 ├── evaluate.py    # MSE, RMSE, MAE, and R² output
-├── metrics.py     # bonus metric functions
-└── tests/
-	└── test_metrics.py
-Makefile           # project command shortcuts
+└── metrics.py     # bonus metric functions
 pytest.ini         # pytest configuration
 requirements.txt   # Python dependencies
 .gitignore         # ignored files
@@ -66,22 +63,6 @@ Create a virtual environment and install the dependencies listed in
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-```
-
-## Intended Commands
-
-The `Makefile` provides shortcuts for the main workflow:
-
-```bash
-make train
-make predict
-```
-
-You can override the data and model paths. `make predict` prompts for mileage:
-
-```bash
-make train DATA=data/data.csv MODEL=thetas.json
-make predict MODEL=thetas.json
 ```
 
 ## Reference
