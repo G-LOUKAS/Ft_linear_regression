@@ -1,3 +1,2 @@
 matplotlib
 PyQt5
-pytest
